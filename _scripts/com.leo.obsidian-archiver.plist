@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Obsidian 自動歸檔排程（macOS launchd）
+  預設：每天晚上 21:00 執行
+
+  安裝方式（終端機）：
+    cp ~/path/to/vault/_scripts/com.leo.obsidian-archiver.plist \
+       ~/Library/LaunchAgents/
+    launchctl load ~/Library/LaunchAgents/com.leo.obsidian-archiver.plist
+
+  移除排程：
+    launchctl unload ~/Library/LaunchAgents/com.leo.obsidian-archiver.plist
+
+  修改執行時間：
+    調整下方 <Hour> 和 <Minute> 的值即可。
+-->
+<plist version="1.0">
+<dict>
+
+  <key>Label</key>
+  <string>com.leo.obsidian-archiver</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/python3</string>
+    <string>VAULT_PATH/_scripts/archive-done-notes.py</string>
+  </array>
+
+  <!-- 執行時間：每天 21:00 -->
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key>
+    <integer>21</integer>
+    <key>Minute</key>
+    <integer>0</integer>
+  </dict>
+
+  <!-- 執行日誌 -->
+  <key>StandardOutPath</key>
+  <string>VAULT_PATH/_scripts/archive.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>VAULT_PATH/_scripts/archive-error.log</string>
+
+  <key>RunAtLoad</key>
+  <false/>
+
+</dict>
+</plist>

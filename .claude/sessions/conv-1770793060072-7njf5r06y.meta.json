@@ -1,0 +1,20 @@
+{
+  "id": "conv-1770793060072-7njf5r06y",
+  "title": "Explain MySQL database workflow",
+  "titleGenerationStatus": "success",
+  "createdAt": 1770793060075,
+  "updatedAt": 1770793076919,
+  "lastResponseAt": 1770793076919,
+  "sessionId": "27b3eeb7-c861-4e00-a829-8de1fdc53071",
+  "sdkSessionId": "27b3eeb7-c861-4e00-a829-8de1fdc53071",
+  "currentNote": "mermaid 圖/onehub CI-CD flow.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 6,
+    "cacheCreationInputTokens": 1102,
+    "cacheReadInputTokens": 20156,
+    "contextWindow": 200000,
+    "contextTokens": 21264,
+    "percentage": 11
+  }
+}

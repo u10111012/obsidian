@@ -1,0 +1,254 @@
+{
+  "main": {
+    "id": "4041fa901d263e1d",
+    "type": "split",
+    "children": [
+      {
+        "id": "bc2d368e794e6416",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "920efa394896a33f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "30 - Resources/databases/sql-schema-design.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "sql-schema-design"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bb48bea0f80a18b2",
+    "type": "split",
+    "children": [
+      {
+        "id": "2fa81a1ba0e38ae5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e6cc44a70f896ec2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8a2e1f4fc8aff78a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "68d929793038558c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 341.5
+  },
+  "right": {
+    "id": "22d2e49ca39877c0",
+    "type": "split",
+    "children": [
+      {
+        "id": "d6768203c316a1c5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7903bde12c0e74f0",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "mermaid 圖/onehub CI-CD flow.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for onehub CI-CD flow"
+            }
+          },
+          {
+            "id": "bdac9ad73a92d91c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "mermaid 圖/onehub iframe.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from onehub iframe"
+            }
+          },
+          {
+            "id": "cfac330ee36571d5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "2efbb4fe851e9d4f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Video Management.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Video Management"
+            }
+          },
+          {
+            "id": "8f4f1ba71f995d97",
+            "type": "leaf",
+            "state": {
+              "type": "claudian-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "claudian-view"
+            }
+          },
+          {
+            "id": "0827a8b029d7de13",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          },
+          {
+            "id": "ebe69463d3c9f5cf",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {},
+              "icon": "checkmark",
+              "title": "Todo List"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "horizontal",
+    "width": 326.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "templater-obsidian:Templater": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "920efa394896a33f",
+  "lastOpenFiles": [
+    "2026-03-01.md",
+    "30 - Resources/obsidian-system/Obsidian-PARA-Engineer.md",
+    "99 - Templates/tpl-ticket.md",
+    "30 - Resources/databases/sql-schema-design.md",
+    "30 - Resources/databases",
+    "99 - Templates/tpl-learning-sql.md",
+    "99 - Templates/tpl-learning.md",
+    "99 - Templates/tpl-project-index.md",
+    "99 - Templates/tpl-on-call-log.md",
+    "30 - Resources/frontend/React Query.md",
+    "30 - Resources/frontend/Cookies.md",
+    "20 - Areas/personal/订阅清单.md",
+    "20 - Areas/personal/桌遊社購入清單：.md",
+    "10 - Projects/onehub/tickets/Error Minified React error.md",
+    "10 - Projects/onehub/tickets/AT-1762.md",
+    "📑 筆記索引.md",
+    "20 - Areas/on-call/2026-02-11.md",
+    "40 - Archive/_unsorted/Untitled.canvas",
+    "30 - Resources/devops-infra/k8s cluster proxy.md",
+    "30 - Resources/devops-infra/K8S.md",
+    "20 - Areas/personal/team building.md",
+    "20 - Areas/personal/Gmail 过滤器设置指南.md",
+    "20 - Areas/ai-tools/Ai prompt.md",
+    "10 - Projects/speckit/Spec-Kit Pain Points.md",
+    "10 - Projects/onehub/Video Management.md",
+    "10 - Projects/onehub/sx-onehub admin.md",
+    "10 - Projects/onehub/onehub iframe 2.md",
+    "10 - Projects/onehub/onehub 權限 script.md",
+    "_scripts/install-scheduler.sh",
+    "_scripts/com.leo.obsidian-archiver.plist",
+    "_scripts/archive-done-notes.py",
+    "_attachments/Untitled diagram-2025-12-05-083256.png",
+    "_scripts",
+    "_attachments/flow.png",
+    "_attachments/Screenshot 2025-11-23 at 7.50.26 PM.png",
+    "_attachments/spec-workflow.jpeg",
+    "40 - Archive/_unsorted/Untitled 1.canvas",
+    "30 - Resources/frontend/React-Query-Tech-Share.pptx",
+    "_attachments",
+    "99 - Templates",
+    "40 - Archive/_unsorted",
+    "40 - Archive",
+    "Untitled.canvas",
+    "Untitled 1.canvas",
+    "Untitled diagram-2025-12-05-083256.png",
+    "前端相關知識/spec-workflow.jpeg",
+    "flow.png",
+    "前端相關知識/Screenshot 2025-11-23 at 7.50.26 PM.png"
+  ]
+}

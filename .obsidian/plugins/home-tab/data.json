@@ -1,0 +1,54 @@
+{
+  "logoType": "default",
+  "logo": {
+    "lucideIcon": "",
+    "imagePath": "",
+    "imageLink": ""
+  },
+  "logoScale": 1.2,
+  "iconColorType": "default",
+  "wordmark": "Obsidian",
+  "customFont": "interfaceFont",
+  "fontSize": "4em",
+  "fontColorType": "default",
+  "fontWeight": 600,
+  "maxResults": 5,
+  "showbookmarkedFiles": true,
+  "showRecentFiles": false,
+  "maxRecentFiles": 5,
+  "storeRecentFile": true,
+  "showPath": true,
+  "selectionHighlight": "default",
+  "showShortcuts": true,
+  "markdownOnly": false,
+  "unresolvedLinks": false,
+  "recentFilesStore": [
+    {
+      "filepath": "30 - Resources/databases/sql-schema-design.md",
+      "timestamp": 1772354209271
+    },
+    {
+      "filepath": "30 - Resources/obsidian-system/Obsidian-PARA-Engineer.md",
+      "timestamp": 1772354140584
+    },
+    {
+      "filepath": "99 - Templates/tpl-ticket.md",
+      "timestamp": 1772353915979
+    },
+    {
+      "filepath": "99 - Templates/tpl-project-index.md",
+      "timestamp": 1772353697597
+    },
+    {
+      "filepath": "99 - Templates/tpl-on-call-log.md",
+      "timestamp": 1772353694864
+    }
+  ],
+  "bookmarkedFileStore": [],
+  "searchDelay": 0,
+  "replaceNewTabs": true,
+  "newTabOnStart": false,
+  "closePreviousSessionTabs": false,
+  "omnisearch": false,
+  "showOmnisearchExcerpt": true
+}
